@@ -3,3 +3,7 @@
 # Diagram
 
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%202/documentation/1.PNG?raw=true)
+
+# Sample Result set
+(Negative, 10)
+(Positive, 20)

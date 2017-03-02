@@ -19,3 +19,8 @@ Accracy obtained = 12/25 = 0.48
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%206/Documentation/question%201%20screenshots/4.JPG?raw=true)
 
 # Question 2
+
+As for this part the data set is the same as used in the above question. There are three categories of data i.e. planes, cars, ships. At first part, the clarifai API is used in the android app which uploads an image to the clarifai server and get the clarified results.
+
+
+The second part is fuzzy classification. The image is uploaded as BASE64 string to the SPARK API server after that the fuzzy classification algorithm is used which compares the current image features with the already labelled RANDOM_DECISION_FOREST. The code for the implementation is as below

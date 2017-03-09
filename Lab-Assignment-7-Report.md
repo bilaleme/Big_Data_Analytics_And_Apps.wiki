@@ -16,10 +16,16 @@ Simple video player is implemented with headtracking and spatial audio feature i
 
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%207/Documentation/3.jpg?raw=true)
 
+<br>
+
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%207/Documentation/4.jpg?raw=true)
 
+
+<br>
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%207/Documentation/5.jpg?raw=true)
 
+<br>
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%207/Documentation/6.jpg?raw=true)
 
+<br>
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%207/Documentation/7.jpg?raw=true)

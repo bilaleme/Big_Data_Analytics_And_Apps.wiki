@@ -20,6 +20,8 @@ There are four classes that i am using these classes consist of images of the ha
 
 The program doesn't use mnist data instead it converts the training and testing images at runtime to numpy arrays and perform all the computations for training and testing. In this way, the testing and training images can be updated easily without the need to convert them to mnist zipped format. We can scale the dataset for training and testing, also the number of classes can be made generic so that we can just input the number of classes and the rest of the tuning parameters are updated accordingly.  Also in this code the resolution can be increased easily without having to worry about the weights and bias arrays shape.
 
+The training images are split into the sets of 7 images each and intermediate accuracy values are computed for set of 7 images as the total training images set is 84 images and same is the different testing set of 84 images.
+
 ## Results and Visualizations
 
 <br><br>

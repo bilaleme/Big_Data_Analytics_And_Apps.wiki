@@ -23,10 +23,15 @@ The program doesn't use mnist data instead it converts the training and testing 
 ## Results and Visualizations
 
 <br><br>
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/pics/5.JPG?raw=true)
 <br><br>
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/pics/6.JPG?raw=true)
 <br><br>
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/pics/7.JPG?raw=true)
 <br><br>
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/pics/8.JPG?raw=true)
 <br><br>
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/pics/9.JPG?raw=true)
 <br><br>
 
 # Google Conversation API

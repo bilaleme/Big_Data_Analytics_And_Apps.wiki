@@ -37,3 +37,49 @@ The training images are split into the sets of 7 images each and intermediate ac
 <br><br>
 
 # Google Conversation API
+
+## Heroku Service
+Firstly i built a java based web service that is deployed on the heroku cloud platform. The service listens to the web hooks from google conversation api bot and generates an outbound event.In my local machine a NodeJS application listens to the events generated from the heroku service and generates results accordingly.
+
+<br><br>
+
+[https://bilal-service.herokuapp.com/ImageService](https://bilal-service.herokuapp.com/ImageService)
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/1.JPG?raw=true)
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/2.JPG?raw=true)
+
+<br><br>
+
+
+## Google Conversation Bot
+Second part consist of a bot in google conversation platform. the bot consist of transport entities which are planes cars and ships. The bot receives the question commands from user and accordingly hook the web service with appropriate parameters. The heroku service is run and generates an event accordingly. The client application listens to the event and updates UI
+
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/3.JPG?raw=true)
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/4.JPG?raw=true)
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/5.JPG?raw=true)
+
+<br><br>
+
+## Clarifai Part
+Whenever the images are loaded, clarifai API is called against each image using it's url inside the client application. The clarifai results are shown as different containers for each of the images.
+
+
+<br><br>
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%209/documentation/gpics/6.JPG?raw=true)
+
+<br><br>

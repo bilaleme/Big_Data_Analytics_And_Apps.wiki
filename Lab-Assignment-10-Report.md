@@ -4,27 +4,47 @@ I have trained the google inception model using my own dataset. The dataset i am
 
 # Retraining Dataset
 
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/3.JPG?raw=true)
 
+# Visualizations
 
-# Visualizations training
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/4.JPG?raw=true)
 
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/5.JPG?raw=true)
 
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/6.JPG?raw=true)
 
-# Visualizations validation
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/7.JPG?raw=true)
 
-
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/8.JPG?raw=true)
 
 # SciPy Libraries Download
 
+
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/1.JPG?raw=true)
+
 # Confusion Matrix
 
-# TensorFlow API Application On localhost:5000
+
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/2.JPG?raw=true)
 
 # NodeJS React Application Running localhost:3000
 
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/12.JPG?raw=true)
+
 # Heroku Service Running at https://bilal-service.herokuapp.com/redirect
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/11.JPG?raw=true)
 
 # Google Conversation API connnected with Tensorflow API via Heroku
 
+
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/9.JPG?raw=true)
+
 # Visual Question Answering via Google Conversation
 
+
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2010/Documentation/10.JPG?raw=true)

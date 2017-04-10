@@ -6,7 +6,13 @@ I have trained the google inception model using my own dataset. The dataset i am
 
 
 
-# Visualizations
+# Visualizations training
+
+
+
+# Visualizations validation
+
+
 
 # SciPy Libraries Download
 
@@ -18,4 +24,7 @@ I have trained the google inception model using my own dataset. The dataset i am
 
 # Heroku Service Running at https://bilal-service.herokuapp.com/redirect
 
-# API.AI Bot Integration With Tensorflow API via Heroku Service and NodeJS React
+# Google Conversation API connnected with Tensorflow API via Heroku
+
+# Visual Question Answering via Google Conversation
+

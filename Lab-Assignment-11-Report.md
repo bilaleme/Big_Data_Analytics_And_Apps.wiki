@@ -13,3 +13,6 @@
 # classification output
 
 ![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/blob/master/Lab%20Assignment%2011/Documentation/pics/2.jpg?raw=true)
+
+# Google Conversation with Heroku and Tensorflow API
+![](https://github.com/bilaleme/Big_Data_Analytics_And_Apps/raw/master/Lab%20Assignment%2010/Documentation/9.JPG?raw=true)
